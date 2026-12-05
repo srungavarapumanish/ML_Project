@@ -1,0 +1,10 @@
+[ 2026-12-05 18:23:08,532 ] 18 root - INFO - Logging is started
+[ 2026-12-05 18:23:08,714 ] 97 werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.62:5000
+[ 2026-12-05 18:23:08,715 ] 97 werkzeug - INFO - [33mPress CTRL+C to quit[0m
+[ 2026-12-05 18:24:46,151 ] 97 werkzeug - INFO - 127.0.0.1 - - [05/Dec/2026 18:24:46] "GET / HTTP/1.1" 200 -
+[ 2026-12-05 18:24:46,207 ] 97 werkzeug - INFO - 127.0.0.1 - - [05/Dec/2026 18:24:46] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[ 2026-12-05 18:25:00,240 ] 97 werkzeug - INFO - 127.0.0.1 - - [05/Dec/2026 18:25:00] "GET / HTTP/1.1" 200 -
+[ 2026-12-05 18:25:01,057 ] 97 werkzeug - INFO - 127.0.0.1 - - [05/Dec/2026 18:25:01] "GET / HTTP/1.1" 200 -
