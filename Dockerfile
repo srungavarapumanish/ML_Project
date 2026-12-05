@@ -1,13 +1,14 @@
-from python:3.11.9
+
+FROM python:3.11.9
 
 WORKDIR /app
 
 COPY . .
 
-RUN pip install --upgrade pip 
+RUN pip install --upgrade pip
 
-RUN pip install -r requirements.txt 
+RUN pip install -r requirements.txt
 
 EXPOSE 8501
 
-CMD ['streamlit','run','streamlit_app.py','--server.port=8','--server.address=0.0.0.0']
+CMD ["sh", "-c", "streamlit run streamlit_app.py --server.port=${PORT:-8501} --server.address=0.0.0.0"]
